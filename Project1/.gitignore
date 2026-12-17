@@ -1,0 +1,22 @@
+# Maven generated files
+target/
+
+# Eclipse configuration
+.classpath
+.project
+.settings/
+
+# Compiled Java files
+*.class
+
+# macOS files
+.DS_Store
+
+# Sensitive database configuration
+.env
+db.properties
+db-test.properties
+application-local.properties
+
+# Log files
+*.log
